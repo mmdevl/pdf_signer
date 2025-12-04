@@ -1,7 +1,5 @@
 # pdf-signature
 
-[TOC]
-
 This is a small, fully configurable script that adds (an image of) a signature to PDF files without compromising the quality of the original files. It is very useful if you need to sign hundreds of one- or multi-page files.
 
 There are 2 scripts, one to be used from command line (`pdf-signature-cli.py`) and one to be used with configurations files and can be executed without a terminal (`pdf-signature.py`).
